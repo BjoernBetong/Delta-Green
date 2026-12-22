@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#151614">
 <meta name="robots" content="noindex,nofollow">
-<title>Delta Green · Charakterbogen</title>
+<title>Delta Green · Agenten der Runde</title>
 <link rel="icon" type="image/png" href="./charakterbogen/icon-192.png">
 <style>
 @font-face{font-family:Barlow;font-weight:400;font-display:swap;src:url(./fonts/barlow-latin-400-normal.woff2) format('woff2')}
@@ -16,23 +16,34 @@
 header{background:#151614;color:#fff;padding:calc(28px + env(safe-area-inset-top)) 20px 28px}
 header div,main{max-width:820px;margin:0 auto}
 h1{margin:0;font:700 clamp(38px,8vw,60px)/1 "Barlow Condensed",sans-serif}header p{margin:8px 0 0;color:#c4c9bf}
-main{max-width:860px!important;padding:24px 20px calc(40px + env(safe-area-inset-bottom));display:grid;gap:24px}
+main{max-width:860px!important;padding:24px 20px calc(40px + env(safe-area-inset-bottom));display:grid;gap:32px}
 .c{display:flex;gap:16px;align-items:center;background:var(--pan);border:1px solid var(--ink);padding:14px;color:inherit;text-decoration:none}
 .c img{width:84px;height:84px}.c b{display:block;font:700 26px/1.1 "Barlow Condensed",sans-serif}.c span span{color:var(--mut)}
-.c:focus-visible,.c:hover{outline:3px solid #2c6a3c}
-h2{font:700 24px/1.2 "Barlow Condensed",sans-serif;margin:0 0 6px}ol{margin:0;padding-left:22px}
-.g{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}.m{color:var(--mut);margin:0}
+.l{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}h3{font:700 20px/1.2 "Barlow Condensed",sans-serif;margin:0 0 4px}ul{margin:0;padding-left:22px}li+li{margin-top:4px}.c:focus-visible,.c:hover{outline:3px solid #2c6a3c}
+h2{font:700 26px/1.2 "Barlow Condensed",sans-serif;margin:0 0 10px}ol{margin:0;padding-left:22px}
+.g{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
 </style>
 </head>
 <body>
-<header><div><h1>Delta Green</h1><p>Charakterbogen für iPhone, Android und Computer</p></div></header>
+<header><div><h1>Delta Green</h1><p>Wähle deinen Agenten</p></div></header>
 <main>
-<a class="c" href="./charakterbogen/"><img src="./charakterbogen/icon-192.png" alt=""><span><b>Charakterbogen öffnen</b><span>Mehrere Agenten, Werte werden berechnet</span></span></a>
-<div class="g">
-<div><h2>Android (Chrome)</h2><ol><li>Charakterbogen öffnen und Passwort eingeben.</li><li>„Als App installieren“ antippen, oder im Menü (⋮) „App installieren“.</li></ol></div>
-<div><h2>iPhone und iPad (Safari)</h2><ol><li>Charakterbogen in Safari öffnen.</li><li>„Teilen“ antippen (Quadrat mit Pfeil).</li><li>„Zum Home-Bildschirm“ wählen und bestätigen.</li></ol></div>
+<div class="l">
+<a class="c" href="./luke/"><img src="./luke/icon-192.png" alt="" width="84" height="84"><span><b>Luke Belton</b><span>Lt. Commander</span></span></a>
+<a class="c" href="./marc/"><img src="./marc/icon-192.png" alt="" width="84" height="84"><span><b>Marc Thomsche</b><span>Sanitäter, First Lieutenant</span></span></a>
+<a class="c" href="./deirdre/"><img src="./deirdre/icon-192.png" alt="" width="84" height="84"><span><b>Deirdre Turner</b><span>Ärztin</span></span></a>
+<a class="c" href="./michael/"><img src="./michael/icon-192.png" alt="" width="84" height="84"><span><b>Michael Vanderhoven</b><span>Special Agent</span></span></a>
+<a class="c" href="./matt/"><img src="./matt/icon-192.png" alt="" width="84" height="84"><span><b>Matt Hengstridge</b><span>Profiler</span></span></a>
+<a class="c" href="./wolf/"><img src="./wolf/icon-192.png" alt="" width="84" height="84"><span><b>Jake „Wolf“ Winchester</b><span>Special Agent</span></span></a>
 </div>
-<p class="m">Das Passwort bekommst du von deiner Einsatzleitung. Nach dem ersten Öffnen läuft der Bogen auch ohne Internet. Deine Einträge bleiben auf deinem Gerät.</p>
+<section><h2>So kommt dein Agent aufs Handy</h2>
+<div class="g">
+<div><h3>Android (Chrome)</h3><ol><li>Deinen Agenten oben antippen und dein Passwort eingeben.</li><li>„Als App auf dem Startbildschirm installieren“ antippen, oder im Menü (⋮) „App installieren“.</li></ol></div>
+<div><h3>iPhone und iPad (Safari)</h3><ol><li>Diese Seite in Safari öffnen und deinen Agenten antippen.</li><li>„Teilen“ antippen (Quadrat mit Pfeil), dann „Zum Home-Bildschirm“.</li><li>Die neue App öffnen und dort dein Passwort eingeben.</li></ol></div>
+</div></section>
+<section><h2>Gut zu wissen</h2>
+<ul><li>Jeder Agent hat ein eigenes Passwort. Du bekommst es von deiner Einsatzleitung.</li><li>Nach dem ersten Öffnen läuft der Bogen auch ohne Internet.</li><li>Deine Einträge bleiben nur auf deinem Gerät. Sichere sie ab und zu über „Mehr“ und „Exportieren“.</li></ul></section>
+<section><h2>Neuer Agent oder Gastspieler</h2>
+<a class="c" href="./charakterbogen/"><img src="./charakterbogen/icon-192.png" alt="" width="84" height="84"><span><b>Leerer Charakterbogen</b><span>Für mehrere Agenten, mit eigenem Passwort</span></span></a></section>
 </main>
 </body>
 </html>
